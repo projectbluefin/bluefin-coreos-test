@@ -1,0 +1,24 @@
+version: "1"
+rules:
+  - base: stable
+    upstream: testing
+    mergeMethod: merge
+    mergeUnstable: false
+    reviewers:
+      - castrojo
+      - tulilirockz
+    conflictReviewers:
+      - castrojo
+      - tulilirockz
+  - base: testing
+    upstream: next
+    mergeMethod: merge
+    mergeUnstable: false
+    reviewers:
+      - castrojo
+      - tulilirockz
+    conflictReviewers:
+      - castrojo
+      - tulilirockz
+label: "promotion"
+conflictLabel: "promotion-conflict"
