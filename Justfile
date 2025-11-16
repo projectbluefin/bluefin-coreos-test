@@ -177,7 +177,7 @@ build $image="bluefin" $tag="latest" $flavor="main" rechunk="0" ghcr="0" pipelin
         BUILD_ARGS+=("--progress" "plain")
     fi
 
-    # Labels
+    # Labels 
     LABELS=()
     LABELS+=("--label" "org.opencontainers.image.title=${image_name}")
     LABELS+=("--label" "org.opencontainers.image.version=${ver}")
